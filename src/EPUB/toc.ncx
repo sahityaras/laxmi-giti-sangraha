@@ -1,0 +1,494 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20260214100048" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>लक्ष्मी गीति-सङ्ग्रह</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>झण्डागान</text>
+      </navLabel>
+      <content src="text/jhandagana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>मलाई</text>
+      </navLabel>
+      <content src="text/malai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>दमाइँ-दाइ</text>
+      </navLabel>
+      <content src="text/damai-dai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>बिदाइ</text>
+      </navLabel>
+      <content src="text/bidai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>झाँकी</text>
+      </navLabel>
+      <content src="text/jhaki.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>जाग</text>
+      </navLabel>
+      <content src="text/jaga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>शान्ति गीत</text>
+      </navLabel>
+      <content src="text/shanti-gita.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>किसान</text>
+      </navLabel>
+      <content src="text/kisana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>रोपाइँ गान</text>
+      </navLabel>
+      <content src="text/ropai-gana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>वन र जन</text>
+      </navLabel>
+      <content src="text/vana-ra-jana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>त्रिभुवनका जाग्दा झिल्का</text>
+      </navLabel>
+      <content src="text/tribhuvanaka-jagda-jhilka.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>हामी दाउरे दाउरेनी</text>
+      </navLabel>
+      <content src="text/hami-daure-daureni.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>श्री ५ महेन्द्रको शुभराज्याभिषेकका उपलक्ष्यमा</text>
+      </navLabel>
+      <content src="text/shri-5-mahendrako-shubharajyabhishekaka.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>हुनुको मात</text>
+      </navLabel>
+      <content src="text/hunuko-mata.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>वाणीप्रति</text>
+      </navLabel>
+      <content src="text/vaniprati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>साउन आउँछ</text>
+      </navLabel>
+      <content src="text/sauna-aucha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>मधुबाला प्रकृतिप्रति</text>
+      </navLabel>
+      <content src="text/madhubala-prakrritiprati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>आकाश-गंगा</text>
+      </navLabel>
+      <content src="text/akasha-ganga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_22">
+      <navLabel>
+        <text>वियुक्ता</text>
+      </navLabel>
+      <content src="text/viyukta.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_23">
+      <navLabel>
+        <text>ए सुन्दर ! चढाउँछु यो बाली !</text>
+      </navLabel>
+      <content src="text/e-sundara-chadhauchu-yo-bali.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_24">
+      <navLabel>
+        <text>कवि जीवन</text>
+      </navLabel>
+      <content src="text/kavi-jivana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_25">
+      <navLabel>
+        <text>बाढीकी विष्णुमती</text>
+      </navLabel>
+      <content src="text/badhiki-vishnumati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_26">
+      <navLabel>
+        <text>कोइलीलाई</text>
+      </navLabel>
+      <content src="text/koililai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_27">
+      <navLabel>
+        <text>ताराहरूसँग</text>
+      </navLabel>
+      <content src="text/taraharusaga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_28">
+      <navLabel>
+        <text>बच्ची र प्रौढा पृथिवी</text>
+      </navLabel>
+      <content src="text/bachchi-ra-praudha-prrithivi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_29">
+      <navLabel>
+        <text>एक बिहान</text>
+      </navLabel>
+      <content src="text/eka-bihana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_30">
+      <navLabel>
+        <text>बिहानी बिगुलध्वनि</text>
+      </navLabel>
+      <content src="text/bihani-biguladhvani.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_31">
+      <navLabel>
+        <text>धिक्कार र धन्यवाद</text>
+      </navLabel>
+      <content src="text/dhikkara-ra-dhanyavada.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_32">
+      <navLabel>
+        <text>आशावादी नेपाल</text>
+      </navLabel>
+      <content src="text/ashavadi-nepala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_33">
+      <navLabel>
+        <text>वर्षाको रातमा</text>
+      </navLabel>
+      <content src="text/varshako-ratama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_34">
+      <navLabel>
+        <text>जूनकीरीलाई</text>
+      </navLabel>
+      <content src="text/junakirilai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_35">
+      <navLabel>
+        <text>गोसाइँकुण्डको यात्री</text>
+      </navLabel>
+      <content src="text/gosaikundako-yatri.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_36">
+      <navLabel>
+        <text>हिमालयको प्रेमजोगीको गान</text>
+      </navLabel>
+      <content src="text/himalayako-premajogiko-gana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_37">
+      <navLabel>
+        <text>नखलिस्तान</text>
+      </navLabel>
+      <content src="text/nakhalistana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_38">
+      <navLabel>
+        <text>हिन्दू-विधवा</text>
+      </navLabel>
+      <content src="text/hindu-vidhava.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_39">
+      <navLabel>
+        <text>मेरो नरोपिएको खेतअगाडि</text>
+      </navLabel>
+      <content src="text/mero-naropieko-khetaagadi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_40">
+      <navLabel>
+        <text>साँचो हराएको बेला</text>
+      </navLabel>
+      <content src="text/sacho-haraeko-bela.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_41">
+      <navLabel>
+        <text>पुष्पक्रन्दन</text>
+      </navLabel>
+      <content src="text/pushpakrandana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_42">
+      <navLabel>
+        <text>मान्छे खोजें</text>
+      </navLabel>
+      <content src="text/manche-khoje.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_43">
+      <navLabel>
+        <text>माग्नेसँग</text>
+      </navLabel>
+      <content src="text/magnesaga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_44">
+      <navLabel>
+        <text>प्रेमपरी</text>
+      </navLabel>
+      <content src="text/premapari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_45">
+      <navLabel>
+        <text>अमरजोडी</text>
+      </navLabel>
+      <content src="text/amarajodi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_46">
+      <navLabel>
+        <text>जलभुवाको प्रेमपत्र</text>
+      </navLabel>
+      <content src="text/jalabhuvako-premapatra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_47">
+      <navLabel>
+        <text>लहरको बोली</text>
+      </navLabel>
+      <content src="text/laharako-boli.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_48">
+      <navLabel>
+        <text>साउन</text>
+      </navLabel>
+      <content src="text/sauna.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_49">
+      <navLabel>
+        <text>जलमेला</text>
+      </navLabel>
+      <content src="text/jalamela.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_50">
+      <navLabel>
+        <text>आषाढ-संक्रान्ति</text>
+      </navLabel>
+      <content src="text/ashadha-sankranti.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_51">
+      <navLabel>
+        <text>पोशाक झर्दा</text>
+      </navLabel>
+      <content src="text/poshaka-jharda.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_52">
+      <navLabel>
+        <text>भिखारीको पुकार</text>
+      </navLabel>
+      <content src="text/bhikhariko-pukara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_53">
+      <navLabel>
+        <text>युवकप्रति</text>
+      </navLabel>
+      <content src="text/yuvakaprati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_54">
+      <navLabel>
+        <text>पन्छी</text>
+      </navLabel>
+      <content src="text/panchi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_55">
+      <navLabel>
+        <text>तिहारको कुकुरलाई</text>
+      </navLabel>
+      <content src="text/tiharako-kukuralai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_56">
+      <navLabel>
+        <text>धानका बाला</text>
+      </navLabel>
+      <content src="text/dhanaka-bala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_57">
+      <navLabel>
+        <text>भैलो गीत</text>
+      </navLabel>
+      <content src="text/bhailo-gita.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_58">
+      <navLabel>
+        <text>जल्दी रूपरानीलाई</text>
+      </navLabel>
+      <content src="text/jaldi-ruparanilai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_59">
+      <navLabel>
+        <text>तीन स्वर्गवासी बच्चाको संझना</text>
+      </navLabel>
+      <content src="text/tina-svargavasi-bachchako-samjhana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_60">
+      <navLabel>
+        <text>वैशाख पूर्णिमाको गान</text>
+      </navLabel>
+      <content src="text/vaishakha-purnimako-gana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_61">
+      <navLabel>
+        <text>रोपाइँको दिन</text>
+      </navLabel>
+      <content src="text/ropaiko-dina.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_62">
+      <navLabel>
+        <text>वरहिणी गान</text>
+      </navLabel>
+      <content src="text/varahini-gana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_63">
+      <navLabel>
+        <text>पाहुना</text>
+      </navLabel>
+      <content src="text/pahuna.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_64">
+      <navLabel>
+        <text>विश्लेषिक दृष्टि</text>
+      </navLabel>
+      <content src="text/vishleshika-drrishti.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_65">
+      <navLabel>
+        <text>तुलारामको सिद्धान्त</text>
+      </navLabel>
+      <content src="text/tularamako-siddhanta.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_66">
+      <navLabel>
+        <text>बाबु तिनको काँ हो ?</text>
+      </navLabel>
+      <content src="text/babu-tinako-ka-ho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_67">
+      <navLabel>
+        <text>बैंस</text>
+      </navLabel>
+      <content src="text/baisa.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_68">
+      <navLabel>
+        <text>भाद्रान्ततिर</text>
+      </navLabel>
+      <content src="text/bhadrantatira.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_69">
+      <navLabel>
+        <text>धनबाला</text>
+      </navLabel>
+      <content src="text/dhanabala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_70">
+      <navLabel>
+        <text>खोलो</text>
+      </navLabel>
+      <content src="text/kholo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_71">
+      <navLabel>
+        <text>दयाप्रति</text>
+      </navLabel>
+      <content src="text/dayaprati.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_72">
+      <navLabel>
+        <text>टुक्रा बादल</text>
+      </navLabel>
+      <content src="text/tukra-badala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_73">
+      <navLabel>
+        <text>ठूला र सानासँग</text>
+      </navLabel>
+      <content src="text/thula-ra-sanasaga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_74">
+      <navLabel>
+        <text>स्रष्टाको ध्वनि</text>
+      </navLabel>
+      <content src="text/srashtako-dhvani.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_75">
+      <navLabel>
+        <text>बादलदेशमा</text>
+      </navLabel>
+      <content src="text/badaladeshama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_76">
+      <navLabel>
+        <text>पूँजीपतिलाई</text>
+      </navLabel>
+      <content src="text/pujipatilai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_77">
+      <navLabel>
+        <text>बुढानीलकण्ठतिर</text>
+      </navLabel>
+      <content src="text/budhanilakanthatira.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_78">
+      <navLabel>
+        <text>यो युग</text>
+      </navLabel>
+      <content src="text/yo-yuga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_79">
+      <navLabel>
+        <text>राष्ट्रभाषाको प्रेम</text>
+      </navLabel>
+      <content src="text/rashtrabhashako-prema.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

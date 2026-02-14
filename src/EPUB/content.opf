@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-02-14T10:00:48Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260214100048</dc:identifier>
+    <dc:title>लक्ष्मी गीति-सङ्ग्रह</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लक्ष्मीप्रसाद देवकोटा</dc:creator>
+    <dc:date>2026-02-14T10:00:48Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="मञ्जरी पब्लिकेशन"></meta>
+    <meta name="source_edition" content="पहिलो"></meta>
+    <meta name="source_year" content="२०७५"></meta>
+    <meta name="source_isbn" content="978-9937-712-41-5"></meta>
+    <meta name="book_about" content="निर्मल व्यक्तित्वका धनी महाकवि लक्ष्मीप्रसाद देवकोटाका बहुमूल्य कृति-रत्नहरू मध्ये एक हो– 'लक्ष्मी गीति-सङ्ग्रह' ।&#10;विभिन्न कालखण्डमा लेखिएका ७६ वटा गीतहरूको यो सँगालोले उनको तात्कालीन परिस्थिति र मनस्थिति उद्घाटन गर्छन् । कतै मधुरसपान गर्न बसेका बेलाको रूमानी क्षण भेटिन्छ त कतै मधुवालाहरूको रोमान्टिक बयान । कतै शोषक-उद्योगपतिहरूको उछित्तो काढ्छन् भने कतै किसानको बयान गरेर भावुक पार्छन् । राष्ट्रप्रतिको प्रेमचाहिँ जुन कुनै गीतमा छचल्किएको छ ।&#10;यसमा सङ्कलित धेरैजसो गीतहरू लोक-लयबद्ध छन् । गायनका दृष्टिले असजिलाजस्ता लागे पनि विचार र भावका दृष्टिले गहन् छन् । सामालोचक डा. चूडामणि बन्धुकै शब्दमा– 'कुनै गीतमा हुरीको बेग छ भने कुनैमा समुद्रको गाम्भीर्य, कुनैमा समस्त-क्लिष्ट शब्दावलीको प्रयोग छ भने कुनैमा सरल शब्दावलीको ।'"></meta>
+    <meta name="book_genre" content="गीतिसङ्ग्रह"></meta>
+    <meta name="book_slug" content="laxmi-giti-sangraha"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/jhandagana.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/malai.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/damai-dai.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/bidai.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/jhaki.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/jaga.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/shanti-gita.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="text/kisana.xhtml" id="chapter_11" media-type="application/xhtml+xml"/>
+    <item href="text/ropai-gana.xhtml" id="chapter_12" media-type="application/xhtml+xml"/>
+    <item href="text/vana-ra-jana.xhtml" id="chapter_13" media-type="application/xhtml+xml"/>
+    <item href="text/tribhuvanaka-jagda-jhilka.xhtml" id="chapter_14" media-type="application/xhtml+xml"/>
+    <item href="text/hami-daure-daureni.xhtml" id="chapter_15" media-type="application/xhtml+xml"/>
+    <item href="text/shri-5-mahendrako-shubharajyabhishekaka.xhtml" id="chapter_16" media-type="application/xhtml+xml"/>
+    <item href="text/hunuko-mata.xhtml" id="chapter_17" media-type="application/xhtml+xml"/>
+    <item href="text/vaniprati.xhtml" id="chapter_18" media-type="application/xhtml+xml"/>
+    <item href="text/sauna-aucha.xhtml" id="chapter_19" media-type="application/xhtml+xml"/>
+    <item href="text/madhubala-prakrritiprati.xhtml" id="chapter_20" media-type="application/xhtml+xml"/>
+    <item href="text/akasha-ganga.xhtml" id="chapter_21" media-type="application/xhtml+xml"/>
+    <item href="text/viyukta.xhtml" id="chapter_22" media-type="application/xhtml+xml"/>
+    <item href="text/e-sundara-chadhauchu-yo-bali.xhtml" id="chapter_23" media-type="application/xhtml+xml"/>
+    <item href="text/kavi-jivana.xhtml" id="chapter_24" media-type="application/xhtml+xml"/>
+    <item href="text/badhiki-vishnumati.xhtml" id="chapter_25" media-type="application/xhtml+xml"/>
+    <item href="text/koililai.xhtml" id="chapter_26" media-type="application/xhtml+xml"/>
+    <item href="text/taraharusaga.xhtml" id="chapter_27" media-type="application/xhtml+xml"/>
+    <item href="text/bachchi-ra-praudha-prrithivi.xhtml" id="chapter_28" media-type="application/xhtml+xml"/>
+    <item href="text/eka-bihana.xhtml" id="chapter_29" media-type="application/xhtml+xml"/>
+    <item href="text/bihani-biguladhvani.xhtml" id="chapter_30" media-type="application/xhtml+xml"/>
+    <item href="text/dhikkara-ra-dhanyavada.xhtml" id="chapter_31" media-type="application/xhtml+xml"/>
+    <item href="text/ashavadi-nepala.xhtml" id="chapter_32" media-type="application/xhtml+xml"/>
+    <item href="text/varshako-ratama.xhtml" id="chapter_33" media-type="application/xhtml+xml"/>
+    <item href="text/junakirilai.xhtml" id="chapter_34" media-type="application/xhtml+xml"/>
+    <item href="text/gosaikundako-yatri.xhtml" id="chapter_35" media-type="application/xhtml+xml"/>
+    <item href="text/himalayako-premajogiko-gana.xhtml" id="chapter_36" media-type="application/xhtml+xml"/>
+    <item href="text/nakhalistana.xhtml" id="chapter_37" media-type="application/xhtml+xml"/>
+    <item href="text/hindu-vidhava.xhtml" id="chapter_38" media-type="application/xhtml+xml"/>
+    <item href="text/mero-naropieko-khetaagadi.xhtml" id="chapter_39" media-type="application/xhtml+xml"/>
+    <item href="text/sacho-haraeko-bela.xhtml" id="chapter_40" media-type="application/xhtml+xml"/>
+    <item href="text/pushpakrandana.xhtml" id="chapter_41" media-type="application/xhtml+xml"/>
+    <item href="text/manche-khoje.xhtml" id="chapter_42" media-type="application/xhtml+xml"/>
+    <item href="text/magnesaga.xhtml" id="chapter_43" media-type="application/xhtml+xml"/>
+    <item href="text/premapari.xhtml" id="chapter_44" media-type="application/xhtml+xml"/>
+    <item href="text/amarajodi.xhtml" id="chapter_45" media-type="application/xhtml+xml"/>
+    <item href="text/jalabhuvako-premapatra.xhtml" id="chapter_46" media-type="application/xhtml+xml"/>
+    <item href="text/laharako-boli.xhtml" id="chapter_47" media-type="application/xhtml+xml"/>
+    <item href="text/sauna.xhtml" id="chapter_48" media-type="application/xhtml+xml"/>
+    <item href="text/jalamela.xhtml" id="chapter_49" media-type="application/xhtml+xml"/>
+    <item href="text/ashadha-sankranti.xhtml" id="chapter_50" media-type="application/xhtml+xml"/>
+    <item href="text/poshaka-jharda.xhtml" id="chapter_51" media-type="application/xhtml+xml"/>
+    <item href="text/bhikhariko-pukara.xhtml" id="chapter_52" media-type="application/xhtml+xml"/>
+    <item href="text/yuvakaprati.xhtml" id="chapter_53" media-type="application/xhtml+xml"/>
+    <item href="text/panchi.xhtml" id="chapter_54" media-type="application/xhtml+xml"/>
+    <item href="text/tiharako-kukuralai.xhtml" id="chapter_55" media-type="application/xhtml+xml"/>
+    <item href="text/dhanaka-bala.xhtml" id="chapter_56" media-type="application/xhtml+xml"/>
+    <item href="text/bhailo-gita.xhtml" id="chapter_57" media-type="application/xhtml+xml"/>
+    <item href="text/jaldi-ruparanilai.xhtml" id="chapter_58" media-type="application/xhtml+xml"/>
+    <item href="text/tina-svargavasi-bachchako-samjhana.xhtml" id="chapter_59" media-type="application/xhtml+xml"/>
+    <item href="text/vaishakha-purnimako-gana.xhtml" id="chapter_60" media-type="application/xhtml+xml"/>
+    <item href="text/ropaiko-dina.xhtml" id="chapter_61" media-type="application/xhtml+xml"/>
+    <item href="text/varahini-gana.xhtml" id="chapter_62" media-type="application/xhtml+xml"/>
+    <item href="text/pahuna.xhtml" id="chapter_63" media-type="application/xhtml+xml"/>
+    <item href="text/vishleshika-drrishti.xhtml" id="chapter_64" media-type="application/xhtml+xml"/>
+    <item href="text/tularamako-siddhanta.xhtml" id="chapter_65" media-type="application/xhtml+xml"/>
+    <item href="text/babu-tinako-ka-ho.xhtml" id="chapter_66" media-type="application/xhtml+xml"/>
+    <item href="text/baisa.xhtml" id="chapter_67" media-type="application/xhtml+xml"/>
+    <item href="text/bhadrantatira.xhtml" id="chapter_68" media-type="application/xhtml+xml"/>
+    <item href="text/dhanabala.xhtml" id="chapter_69" media-type="application/xhtml+xml"/>
+    <item href="text/kholo.xhtml" id="chapter_70" media-type="application/xhtml+xml"/>
+    <item href="text/dayaprati.xhtml" id="chapter_71" media-type="application/xhtml+xml"/>
+    <item href="text/tukra-badala.xhtml" id="chapter_72" media-type="application/xhtml+xml"/>
+    <item href="text/thula-ra-sanasaga.xhtml" id="chapter_73" media-type="application/xhtml+xml"/>
+    <item href="text/srashtako-dhvani.xhtml" id="chapter_74" media-type="application/xhtml+xml"/>
+    <item href="text/badaladeshama.xhtml" id="chapter_75" media-type="application/xhtml+xml"/>
+    <item href="text/pujipatilai.xhtml" id="chapter_76" media-type="application/xhtml+xml"/>
+    <item href="text/budhanilakanthatira.xhtml" id="chapter_77" media-type="application/xhtml+xml"/>
+    <item href="text/yo-yuga.xhtml" id="chapter_78" media-type="application/xhtml+xml"/>
+    <item href="text/rashtrabhashako-prema.xhtml" id="chapter_79" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+    <itemref idref="chapter_11"/>
+    <itemref idref="chapter_12"/>
+    <itemref idref="chapter_13"/>
+    <itemref idref="chapter_14"/>
+    <itemref idref="chapter_15"/>
+    <itemref idref="chapter_16"/>
+    <itemref idref="chapter_17"/>
+    <itemref idref="chapter_18"/>
+    <itemref idref="chapter_19"/>
+    <itemref idref="chapter_20"/>
+    <itemref idref="chapter_21"/>
+    <itemref idref="chapter_22"/>
+    <itemref idref="chapter_23"/>
+    <itemref idref="chapter_24"/>
+    <itemref idref="chapter_25"/>
+    <itemref idref="chapter_26"/>
+    <itemref idref="chapter_27"/>
+    <itemref idref="chapter_28"/>
+    <itemref idref="chapter_29"/>
+    <itemref idref="chapter_30"/>
+    <itemref idref="chapter_31"/>
+    <itemref idref="chapter_32"/>
+    <itemref idref="chapter_33"/>
+    <itemref idref="chapter_34"/>
+    <itemref idref="chapter_35"/>
+    <itemref idref="chapter_36"/>
+    <itemref idref="chapter_37"/>
+    <itemref idref="chapter_38"/>
+    <itemref idref="chapter_39"/>
+    <itemref idref="chapter_40"/>
+    <itemref idref="chapter_41"/>
+    <itemref idref="chapter_42"/>
+    <itemref idref="chapter_43"/>
+    <itemref idref="chapter_44"/>
+    <itemref idref="chapter_45"/>
+    <itemref idref="chapter_46"/>
+    <itemref idref="chapter_47"/>
+    <itemref idref="chapter_48"/>
+    <itemref idref="chapter_49"/>
+    <itemref idref="chapter_50"/>
+    <itemref idref="chapter_51"/>
+    <itemref idref="chapter_52"/>
+    <itemref idref="chapter_53"/>
+    <itemref idref="chapter_54"/>
+    <itemref idref="chapter_55"/>
+    <itemref idref="chapter_56"/>
+    <itemref idref="chapter_57"/>
+    <itemref idref="chapter_58"/>
+    <itemref idref="chapter_59"/>
+    <itemref idref="chapter_60"/>
+    <itemref idref="chapter_61"/>
+    <itemref idref="chapter_62"/>
+    <itemref idref="chapter_63"/>
+    <itemref idref="chapter_64"/>
+    <itemref idref="chapter_65"/>
+    <itemref idref="chapter_66"/>
+    <itemref idref="chapter_67"/>
+    <itemref idref="chapter_68"/>
+    <itemref idref="chapter_69"/>
+    <itemref idref="chapter_70"/>
+    <itemref idref="chapter_71"/>
+    <itemref idref="chapter_72"/>
+    <itemref idref="chapter_73"/>
+    <itemref idref="chapter_74"/>
+    <itemref idref="chapter_75"/>
+    <itemref idref="chapter_76"/>
+    <itemref idref="chapter_77"/>
+    <itemref idref="chapter_78"/>
+    <itemref idref="chapter_79"/>
+  </spine>
+</package>
